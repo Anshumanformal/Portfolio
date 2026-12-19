@@ -41,9 +41,7 @@ window.PORTFOLIO = {
 
   socials: [
     { id: "github", label: "GitHub", title: "Github profile", url: "https://github.com/Anshumanformal" },
-    { id: "linkedin", label: "LinkedIn", title: "LinkedIn profile", url: "https://www.linkedin.com/in/anshuman-ranjan-formal" },
-    { id: "gitzilla", label: "Gitzilla", title: "Gitzilla-Github repo visualizer", url: "https://gitzilla.netlify.app/users/Anshumanformal" },
-    { id: "aboutme", label: "About.me", title: "About.me", url: "https://about.me/anshumanranjan/getstarted" }
+    { id: "linkedin", label: "LinkedIn", title: "LinkedIn profile", url: "https://www.linkedin.com/in/anshuman-ranjan-formal" }
   ],
 
   experience: [
